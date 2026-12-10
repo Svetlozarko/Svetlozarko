@@ -5,7 +5,7 @@ I work on systems programming in Rust: I contribute to the Wild linker and build
 
 **Open source**
 
-- [Wild](https://github.com/wild-linker/wild), a fast Linux linker: ongoing contributor ([all merged PRs](https://github.com/wild-linker/wild/pulls?q=is%3Apr+author%3ASvetlozarko+is%3Amerged)). Highlights:
+- [Wild](https://github.com/wild-linker/wild), a fast Linux linker: ongoing contributor ([see merged PRs](https://github.com/wild-linker/wild/pulls?q=is%3Apr+author%3ASvetlozarko+is%3Amerged)). Highlights:
   - [#3133](https://github.com/wild-linker/wild/pull/3133): drop `.eh_frame` CIEs left unused after garbage collection
   - [#3155](https://github.com/wild-linker/wild/pull/3155): write identical CIEs only once (1,113 → 3 on Wild's own build, matching GNU ld and lld)
   - [#3162](https://github.com/wild-linker/wild/pull/3162): accept Wild's own `-r` output for C++ code with duplicate inline functions
