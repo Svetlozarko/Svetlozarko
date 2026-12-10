@@ -5,11 +5,9 @@ I work on systems programming in Rust: I contribute to the Wild linker and build
 
 **Open source**
 
-- [Wild](https://github.com/wild-linker/wild), a fast Linux linker: ongoing contributor ([see merged PRs](https://github.com/wild-linker/wild/pulls?q=is%3Apr+author%3ASvetlozarko+is%3Amerged)). Highlights:
-  - [#3133](https://github.com/wild-linker/wild/pull/3133): drop `.eh_frame` CIEs left unused after garbage collection
-  - [#3155](https://github.com/wild-linker/wild/pull/3155): write identical CIEs only once (1,113 → 3 on Wild's own build, matching GNU ld and lld)
-  - [#3162](https://github.com/wild-linker/wild/pull/3162): accept Wild's own `-r` output for C++ code with duplicate inline functions
-- [Reckless](https://github.com/codedeliveryservice/Reckless) chess engine: [#1145](https://github.com/codedeliveryservice/Reckless/pull/1145), a `Syzygy50MoveRule` UCI option (open)
+- [Wild](https://github.com/wild-linker/wild), a fast Linux linker: ongoing contributor ([see merged PRs](https://github.com/wild-linker/wild/pulls?q=is%3Apr+author%3ASvetlozarko+is%3Amerged)). What I work on:
+  - **Stack-unwinding data** (`.eh_frame`): removing unused and duplicate records (1,235 → 3 CIEs on Wild's own build, matching GNU ld and lld) and fixing link failures caused by discarded duplicate C++ functions
+  - **x86-64 code rewriting**: fixing a crash in instruction relaxation on unusual input
 
 **Projects**
 
