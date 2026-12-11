@@ -6,7 +6,7 @@ I work on systems programming in Rust: I contribute to the Wild linker and build
 **Open source**
 
 - [Wild](https://github.com/wild-linker/wild), a fast Linux linker: ongoing contributor ([see merged PRs](https://github.com/wild-linker/wild/pulls?q=is%3Apr+author%3ASvetlozarko+is%3Amerged)). What I work on:
-  - **Stack-unwinding data** (`.eh_frame`): removing unused and duplicate records (1,235 → 3 CIEs on Wild's own build, matching GNU ld and lld) and fixing link failures caused by discarded duplicate C++ functions
+  - **Stack-unwinding data** (`.eh_frame`, SFrame): removing unused and duplicate records (1,235 → 3 CIEs on Wild's own build, matching GNU ld and lld) and fixing link failures caused by discarded duplicate C++ functions
   - **x86-64 code rewriting**: fixing a crash in instruction relaxation on unusual input
 
 **Projects**
